@@ -1,0 +1,36 @@
+
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+env:
+  PROJECT_NAME: Forage Cloud Computing
+  DEVELOPER_NAME: Shayantan Ghosh
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Display welcome message
+        run: echo "Welcome to GitHub Actions!"
+
+      - name: Display environment variables
+        run: |
+          echo "Project - $PROJECT_NAME"
+          echo "Developer - $DEVELOPER_NAME"
+
+      - name: Display repository information
+        run: |
+          echo "Repository - $GITHUB_REPOSITORY"
+          echo "Branch - $GITHUB_REF_NAME"
+
+      - name: Display completion message
+        run: echo "Workflow completed successfully!"

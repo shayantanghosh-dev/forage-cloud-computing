@@ -1,0 +1,32 @@
+# Forage Cloud Computing Job Simulation
+
+## Overview
+
+This repository demonstrates Git version control, GitHub repository management and cloud-based workflow automation using GitHub Actions as part of a Forage Cloud Computing Job Simulation.
+
+## Objectives
+
+- Configure Git on a local development environment.
+- Create and clone a GitHub repository.
+- Understand environment and default variables.
+- Implement an automated GitHub Actions workflow.
+- Execute workflows using GitHub-hosted Linux runners.
+
+## Technologies Used
+
+- Git
+- GitHub
+- GitHub Actions
+- YAML
+- PowerShell
+- Ubuntu
+
+## Workflow
+
+The workflow automatically executes whenever changes are pushed to the main branch. It also supports manual execution through workflow dispatch.
+
+The workflow checks out the repository, displays environment variables and repository information, and prints a completion message.
+
+## Author
+
+Shayantan Ghosh
