@@ -1,6 +1,7 @@
-# Forage Cloud Computing Job Simulation
-
-**Learning exercise · Git, GitHub Actions and cloud-hosted automation**
+<h1 align="center">Forage Cloud Computing Job Simulation</h1>
+<p align="center"><b>Learning exercise · Git, GitHub Actions and cloud-hosted automation</b></p>
+<p align="center"><a href="https://git-scm.com/docs"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/></a> <a href="https://docs.github.com/en/actions"><img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/></a> <a href="https://ubuntu.com/"><img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"/></a> <a href="https://github.com/shayantanghosh-dev/forage-cloud-computing/actions/workflows/first-workflow.yml"><img src="https://github.com/shayantanghosh-dev/forage-cloud-computing/actions/workflows/first-workflow.yml/badge.svg" alt="Workflow"/></a></p>
+<p align="center"><a href="#what-is-implemented">Workflow</a> · <a href="#reproduce">Reproduce</a> · <a href="#scope">Scope</a></p>
 
 This repository documents a virtual job simulation, not employment or a production cloud service.
 
